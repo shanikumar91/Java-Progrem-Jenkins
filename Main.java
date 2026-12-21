@@ -8,5 +8,7 @@ public class Main{
         System.out.println("Hello Krishna");
         System.out.println("Added one more file");
         System.out.println("Hello Mohan");
+        Student student = new Student();
+        student.sayHello();
     }
 }
